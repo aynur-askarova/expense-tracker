@@ -1,6 +1,6 @@
-﻿from dataclasses import dataclass
-import logging
+﻿import logging
 import os
+from dataclasses import dataclass
 
 logging.basicConfig(
     level=logging.INFO,
